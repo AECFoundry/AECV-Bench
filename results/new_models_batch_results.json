@@ -328,5 +328,140 @@
     },
     "done": true,
     "total_cost_usd": 11.3818
+  },
+  "Claude Opus 5.6": {
+    "model_id": "anthropic/claude-opus-5.6",
+    "object_counting": {
+      "accuracy": 0.635,
+      "cost_usd": 2.1978,
+      "succeeded": 120,
+      "total": 120,
+      "mean_latency_s": 12.46
+    },
+    "qa": {
+      "total": 192,
+      "errors": 0,
+      "cost_usd": 2.8418,
+      "mean_latency_s": 12.9
+    },
+    "judge": {
+      "score": 0.9323,
+      "by_type": {
+        "comparison_qa": 0.9318,
+        "counting_qa": 0.881,
+        "ocr_qa": 1.0,
+        "spatial_qa": 0.878
+      }
+    },
+    "done": true,
+    "total_cost_usd": 5.0396
+  },
+  "Claude Sonnet 5.6": {
+    "model_id": "anthropic/claude-sonnet-5.6",
+    "object_counting": {
+      "accuracy": 0.6233,
+      "cost_usd": 1.5414,
+      "succeeded": 120,
+      "total": 120,
+      "mean_latency_s": 20.64
+    },
+    "qa": {
+      "total": 192,
+      "errors": 0,
+      "cost_usd": 1.5089,
+      "mean_latency_s": 21.36
+    },
+    "judge": {
+      "score": 0.9219,
+      "by_type": {
+        "comparison_qa": 0.9091,
+        "counting_qa": 0.8571,
+        "ocr_qa": 1.0,
+        "spatial_qa": 0.878
+      }
+    },
+    "done": true,
+    "total_cost_usd": 3.0503
+  },
+  "OpenAI GPT-6.3 Astra": {
+    "model_id": "openai/gpt-6.3-astra",
+    "object_counting": {
+      "accuracy": 0.6283,
+      "cost_usd": 4.6021,
+      "succeeded": 120,
+      "total": 120,
+      "mean_latency_s": 16.21
+    },
+    "qa": {
+      "total": 192,
+      "errors": 0,
+      "cost_usd": 10.619,
+      "mean_latency_s": 6.78
+    },
+    "judge": {
+      "score": 0.9115,
+      "by_type": {
+        "comparison_qa": 0.9545,
+        "counting_qa": 0.8095,
+        "ocr_qa": 0.9846,
+        "spatial_qa": 0.8537
+      }
+    },
+    "done": true,
+    "total_cost_usd": 15.2211
+  },
+  "OpenAI GPT-6.2 Sol": {
+    "model_id": "openai/gpt-6.2-sol",
+    "object_counting": {
+      "accuracy": 0.6067,
+      "cost_usd": 1.5129,
+      "succeeded": 120,
+      "total": 120,
+      "mean_latency_s": 16.63
+    },
+    "qa": {
+      "total": 192,
+      "errors": 0,
+      "cost_usd": 2.662,
+      "mean_latency_s": 7.21
+    },
+    "judge": {
+      "score": 0.9427,
+      "by_type": {
+        "comparison_qa": 0.9545,
+        "counting_qa": 0.8571,
+        "ocr_qa": 0.9846,
+        "spatial_qa": 0.9512
+      }
+    },
+    "done": true,
+    "total_cost_usd": 4.1749
+  },
+  "OpenAI GPT-6.1 Terra": {
+    "model_id": "openai/gpt-6.1-terra",
+    "object_counting": {
+      "accuracy": 0.5767,
+      "cost_usd": 1.0431,
+      "succeeded": 120,
+      "total": 120,
+      "mean_latency_s": 20.71
+    },
+    "qa": {
+      "total": 192,
+      "errors": 0,
+      "cost_usd": 1.3564,
+      "mean_latency_s": 10.25
+    },
+    "judge": {
+      "score": 0.8854,
+      "by_type": {
+        "comparison_qa": 0.9318,
+        "counting_qa": 0.7857,
+        "ocr_qa": 0.9692,
+        "spatial_qa": 0.8049
+      }
+    },
+    "done": true,
+    "total_cost_usd": 2.3995
   }
 }

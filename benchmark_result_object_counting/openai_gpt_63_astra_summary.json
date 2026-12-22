@@ -1,0 +1,11 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "folders_total": 120,
+  "folders_succeeded": 120,
+  "total_cost_usd": 4.6021,
+  "total_prompt_tokens": 494824,
+  "total_completion_tokens": 16087,
+  "mean_latency_s": 16.21,
+  "median_latency_s": 17.9,
+  "max_latency_s": 26.7
+}

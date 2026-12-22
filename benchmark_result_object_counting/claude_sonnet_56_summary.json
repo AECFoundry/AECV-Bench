@@ -1,0 +1,11 @@
+{
+  "model": "anthropic/claude-sonnet-5.6",
+  "folders_total": 120,
+  "folders_succeeded": 120,
+  "total_cost_usd": 1.5414,
+  "total_prompt_tokens": 448553,
+  "total_completion_tokens": 64432,
+  "mean_latency_s": 20.64,
+  "median_latency_s": 18.2,
+  "max_latency_s": 49.0
+}

@@ -37,6 +37,11 @@ ONLY = os.getenv("BATCH_ONLY")  # substring filter on model name
 MODELS = [
     ("Claude Opus 4.7", "anthropic/claude-opus-4.7", True),
     ("Claude Fable 5", "anthropic/claude-fable-5", True),
+    ("Claude Opus 5.6", "anthropic/claude-opus-5.6", True),
+    ("Claude Sonnet 5.6", "anthropic/claude-sonnet-5.6", True),
+    ("OpenAI GPT-6.3 Astra", "openai/gpt-6.3-astra", True),
+    ("OpenAI GPT-6.2 Sol", "openai/gpt-6.2-sol", True),
+    ("OpenAI GPT-6.1 Terra", "openai/gpt-6.1-terra", True),
     ("OpenAI GPT-5.5", "openai/gpt-5.5", True),
     ("Gemini 3.5 Flash", "google/gemini-3.5-flash", True),
     ("Grok 4.3", "x-ai/grok-4.3", True),

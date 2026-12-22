@@ -1,0 +1,11 @@
+{
+  "model": "anthropic/claude-opus-5.6",
+  "qa_tasks_total": 192,
+  "errors": 0,
+  "total_cost_usd": 2.8418,
+  "total_prompt_tokens": 662113,
+  "total_completion_tokens": 9667,
+  "mean_latency_s": 12.9,
+  "median_latency_s": 13.1,
+  "max_latency_s": 13.7
+}

@@ -1,0 +1,11 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "qa_tasks_total": 192,
+  "errors": 0,
+  "total_cost_usd": 2.662,
+  "total_prompt_tokens": 1313358,
+  "total_completion_tokens": 3530,
+  "mean_latency_s": 7.21,
+  "median_latency_s": 5.6,
+  "max_latency_s": 20.1
+}
