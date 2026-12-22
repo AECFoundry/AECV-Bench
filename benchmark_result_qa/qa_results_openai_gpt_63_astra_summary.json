@@ -1,0 +1,11 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "qa_tasks_total": 192,
+  "errors": 0,
+  "total_cost_usd": 10.619,
+  "total_prompt_tokens": 1313358,
+  "total_completion_tokens": 2803,
+  "mean_latency_s": 6.78,
+  "median_latency_s": 6.9,
+  "max_latency_s": 11.8
+}

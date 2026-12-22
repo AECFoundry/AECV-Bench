@@ -1,0 +1,11 @@
+{
+  "model": "anthropic/claude-opus-5.6",
+  "folders_total": 120,
+  "folders_succeeded": 120,
+  "total_cost_usd": 2.1978,
+  "total_prompt_tokens": 448553,
+  "total_completion_tokens": 20178,
+  "mean_latency_s": 12.46,
+  "median_latency_s": 12.5,
+  "max_latency_s": 13.6
+}

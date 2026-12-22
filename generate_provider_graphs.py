@@ -17,6 +17,9 @@ OUT_QA = "results/qa_llm_judge_results"
 DISPLAY = {
     "gemini_35_flash": "Gemini 3.5 Flash", "gemini_3_pro_preview": "Gemini 3 Pro",
     "gemini_31_pro": "Gemini 3.1 Pro", "gemma_4_31b_it": "Gemma 4 31B",
+    "claude_opus_56": "Claude Opus 5.6", "claude_sonnet_56": "Claude Sonnet 5.6",
+    "openai_gpt_63_astra": "GPT-6.3 Astra", "openai_gpt_62_sol": "GPT-6.2 Sol",
+    "openai_gpt_61_terra": "GPT-6.1 Terra",
     "claude_fable_5": "Claude Fable 5", "claude_opus_47": "Claude Opus 4.7",
     "claude_opus_48": "Claude Opus 4.8", "claude_opus_46": "Claude Opus 4.6",
     "claude_opus_45": "Claude Opus 4.5", "claude_sonnet_46": "Claude Sonnet 4.6",

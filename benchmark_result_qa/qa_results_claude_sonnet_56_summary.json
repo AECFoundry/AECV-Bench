@@ -1,0 +1,11 @@
+{
+  "model": "anthropic/claude-sonnet-5.6",
+  "qa_tasks_total": 192,
+  "errors": 0,
+  "total_cost_usd": 1.5089,
+  "total_prompt_tokens": 662113,
+  "total_completion_tokens": 18466,
+  "mean_latency_s": 21.36,
+  "median_latency_s": 20.25,
+  "max_latency_s": 44.2
+}

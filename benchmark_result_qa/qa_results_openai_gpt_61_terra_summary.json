@@ -1,0 +1,11 @@
+{
+  "model": "openai/gpt-6.1-terra",
+  "qa_tasks_total": 192,
+  "errors": 0,
+  "total_cost_usd": 1.3564,
+  "total_prompt_tokens": 1313358,
+  "total_completion_tokens": 8612,
+  "mean_latency_s": 10.25,
+  "median_latency_s": 7.1,
+  "max_latency_s": 75.8
+}

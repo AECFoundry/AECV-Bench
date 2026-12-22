@@ -1,0 +1,11 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "folders_total": 120,
+  "folders_succeeded": 120,
+  "total_cost_usd": 1.5129,
+  "total_prompt_tokens": 497104,
+  "total_completion_tokens": 51869,
+  "mean_latency_s": 16.63,
+  "median_latency_s": 16.2,
+  "max_latency_s": 46.9
+}

@@ -1,0 +1,11 @@
+{
+  "model": "openai/gpt-6.1-terra",
+  "folders_total": 120,
+  "folders_succeeded": 120,
+  "total_cost_usd": 1.0431,
+  "total_prompt_tokens": 494824,
+  "total_completion_tokens": 109663,
+  "mean_latency_s": 20.71,
+  "median_latency_s": 20.1,
+  "max_latency_s": 46.6
+}
